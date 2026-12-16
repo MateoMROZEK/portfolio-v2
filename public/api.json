@@ -1247,6 +1247,102 @@
       ],
       "columns": 1,
       "type_project": "Project with a friend"
+    },
+    {
+      "name": "OGBridge v3",
+      "slug": "ogbridge-v3",
+      "image": "/projects/ogbridge/v3/jeux.jpg",
+      "released": true,
+      "domain_url": "https://www.oghub.fr/ogbridge",
+      "release_type": "PUBLISHED",
+      "release_date": "13/12/2026",
+      "lite_description": "The OGHub app for Euro Truck Simulator 2 and American Truck Simulator, rebuilt from scratch: automatic deliveries, virtual companies and convoys.",
+      "description": "OGBridge is back as version 3 (beta), rebuilt from scratch for Euro Truck Simulator 2 and American Truck Simulator.<br />The app records every delivery automatically: the route actually driven on the map, the trip journal and a driving score. Players create or join a virtual company (VTC) with its recruitment, roles, fleet, treasury and news, plan convoys and climb the monthly rankings.<br />It also launches the games and includes a store to install plugins, mods and tools, such as HeavyMP, Job Manager and Truck Tools by Farbound Studios.",
+      "categorie": [
+        "development",
+        "app",
+        "design"
+      ],
+      "changelog": [
+        {
+          "name": "v3.0.0 BETA",
+          "date": "13/12/26",
+          "list": [
+            "App rebuilt from scratch, with automatic delivery tracking on ETS2 and ATS",
+            "Logbook: every job with its map, the route driven, the trip journal and a driving score",
+            "Virtual companies: recruitment, roles, fleet, treasury, news and a Discord webhook",
+            "Convoys with several stops and a route that can be edited on the map",
+            "Monthly rankings and challenges for companies and drivers, with badges to win",
+            "Store: skins, mods and creator support",
+            "Current job shown on Discord (can be turned off)"
+          ]
+        }
+      ],
+      "other_images": [
+        "/projects/ogbridge/v3/jeux.jpg",
+        "/projects/ogbridge/v3/en-route.jpg",
+        "/projects/ogbridge/v3/vtc-apercu.jpg",
+        "/projects/ogbridge/v3/vtc-missions.jpg",
+        "/projects/ogbridge/v3/mission.jpg",
+        "/projects/ogbridge/v3/vtc-flotte.jpg",
+        "/projects/ogbridge/v3/vtc-actualites.jpg",
+        "/projects/ogbridge/v3/vtc-economie.jpg",
+        "/projects/ogbridge/v3/vtc-roles.jpg",
+        "/projects/ogbridge/v3/classement-vtc.jpg",
+        "/projects/ogbridge/v3/classement-chauffeurs.jpg",
+        "/projects/ogbridge/v3/magasin.jpg",
+        "/projects/ogbridge/v3/job-manager.jpg"
+      ],
+      "columns": 1,
+      "type_project": "Personal project",
+      "group": "oghub",
+      "technologie": [
+        "tauri",
+        "rust"
+      ]
+    },
+    {
+      "name": "KWC Transport",
+      "slug": "kwc-transport",
+      "image": "/projects/kwc-transport/launcher-accueil.jpg",
+      "released": true,
+      "domain_url": "https://kwc-transport.be",
+      "release_type": "PUBLISHED",
+      "release_date": "16/12/2026",
+      "lite_description": "Launcher and web dashboard for a Euro Truck Simulator 2 virtual transport company, with its own private server.",
+      "description": "KWC Transport is a virtual transport company based in Liège, on Euro Truck Simulator 2. The project, built for KosByyy, covers its launcher and its website.<br />The Electron launcher joins the company's private server in one click and manages everything around it: missions, live map, drivers, payroll, finances, fleet, dealership and workshop. It also installs the game plugins and edits license plates with Truck Tools by Farbound Studios.<br />The website gives drivers the same view from a browser, with Steam sign-in: operations center, live map, deliveries, fleet and leaderboard.<br />The private ETS2 server runs on HeavyMP, and Job Manager creates missions directly inside the game.",
+      "categorie": [
+        "development",
+        "software",
+        "design"
+      ],
+      "other_images": [
+        "/projects/kwc-transport/launcher-accueil.jpg",
+        "/projects/kwc-transport/launcher-missions.jpg",
+        "/projects/kwc-transport/launcher-fiche-mission.jpg",
+        "/projects/kwc-transport/launcher-carte.jpg",
+        "/projects/kwc-transport/launcher-tableau-de-bord.jpg",
+        "/projects/kwc-transport/launcher-conducteurs.jpg",
+        "/projects/kwc-transport/launcher-finances.jpg",
+        "/projects/kwc-transport/launcher-flotte.jpg",
+        "/projects/kwc-transport/launcher-truck-tools.jpg",
+        "/projects/kwc-transport/launcher-plugins.jpg",
+        "/projects/kwc-transport/web-centrale.webp",
+        "/projects/kwc-transport/web-espace.jpg",
+        "/projects/kwc-transport/web-carte.jpg",
+        "/projects/kwc-transport/web-conducteurs.jpg",
+        "/projects/kwc-transport/web-livraisons.jpg",
+        "/projects/kwc-transport/web-flotte.jpg",
+        "/projects/kwc-transport/web-classement.jpg"
+      ],
+      "changelog": [],
+      "columns": 1,
+      "type_project": "Client project",
+      "technologie": [
+        "electronjs",
+        "heavymp",
+        "jobmanager"
+      ]
     }
   ],
   "reviews": [
@@ -1457,6 +1553,26 @@
     {
       "name": "Grape.JS",
       "slug": "grapejs",
+      "icon": ""
+    },
+    {
+      "name": "HeavyMP",
+      "slug": "heavymp",
+      "icon": ""
+    },
+    {
+      "name": "Job Manager",
+      "slug": "jobmanager",
+      "icon": ""
+    },
+    {
+      "name": "Tauri 2.0",
+      "slug": "tauri",
+      "icon": ""
+    },
+    {
+      "name": "Rust",
+      "slug": "rust",
       "icon": ""
     }
   ],

@@ -30,6 +30,8 @@ export const TECH_DEVICON_CLASS: Record<string, string> = {
   reactjs: "devicon-react-original",
   next: "devicon-nextjs-plain",
   electronjs: "devicon-electron-original",
+  tauri: "devicon-tauri-plain",
+  rust: "devicon-rust-plain",
   // No official Devicon icon exists for: discord, api, nextauth, nextui,
   // heroui, http1, http1.1, http2, http3, grapejs — rendered as text only.
 };
